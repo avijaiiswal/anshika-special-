@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>For Anshika 💙💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Baloo+2:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--b1:#D7EBFF;--b2:#9CC9FF;--b3:#4C84E8;--p1:#FFE0EE;--p2:#FFA9D0;--p3:#E5559A;--ink:#26346B;--cr:#FFFBFE;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{margin:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%;overflow:hidden}
+body{background:repeating-linear-gradient(0deg,rgba(76,132,232,.16) 0 1px,transparent 1px 28px),repeating-linear-gradient(90deg,rgba(76,132,232,.16) 0 1px,transparent 1px 28px),linear-gradient(160deg,#FFE9F4,#E1F0FF);font:600 1rem/1.5 'Baloo 2',sans-serif;color:var(--ink);user-select:none;-webkit-user-select:none}
+#bg{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.sc{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:5vh 5vw;text-align:center;opacity:0;pointer-events:none;transition:opacity .7s}.sc.on{opacity:1;pointer-events:auto}
+.win{width:min(90vw,400px);background:var(--cr);border:3px solid var(--ink);border-radius:16px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;text-align:left}.sc.on .win{animation:wp .7s cubic-bezier(.2,1.5,.4,1)}@keyframes wp{from{transform:scale(.6) translateY(40px);opacity:0}}
+.tb{display:flex;align-items:center;gap:6px;padding:.45rem .8rem;background:linear-gradient(90deg,var(--b2),var(--p2));border-bottom:3px solid var(--ink);font:700 .68rem Silkscreen}.tb i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);background:var(--cr)}.tb i:nth-child(2){background:var(--p1)}.tb i:nth-child(3){background:var(--b1)}.tb span{margin-left:auto}
+.bd{padding:1rem 1.1rem}
+.btn{padding:.75rem 1.3rem;border:3px solid var(--ink);border-radius:12px;background:var(--p2);color:var(--ink);box-shadow:4px 4px 0 var(--ink);font:700 .78rem Silkscreen;opacity:0;transition:opacity .5s,transform .1s,box-shadow .1s}.btn.on{opacity:1}.btn:not(.on){pointer-events:none}.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}.btn.b{background:var(--b2)}.btn.g{background:var(--cr)}
+/* boot */
+#term{font:400 .82rem/1.7 'Space Mono',monospace;min-height:9.2rem;color:var(--ink)}#term div{white-space:pre-wrap}#term b{color:var(--p3)}#term u{text-decoration:none;color:var(--b3)}
+.bar{height:26px;border:3px solid var(--ink);border-radius:10px;background:#fff;overflow:hidden;margin-top:.7rem}.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(45deg,var(--p2) 0 10px,var(--b2) 10px 20px);animation:mv 1s linear infinite}@keyframes mv{to{background-position:28px 0}}
+.hi{font:800 clamp(2.2rem,11vw,3.4rem)/1.05 'Baloo 2';color:var(--p3);text-shadow:3px 3px 0 var(--b1),5px 5px 0 var(--ink)}.sm{font:700 .72rem Silkscreen;letter-spacing:.06em;color:var(--b3)}
+/* levels */
+.pips{display:flex;gap:6px;margin-bottom:.7rem}.pips i{flex:1;height:10px;border:2px solid var(--ink);border-radius:6px;background:#fff;transition:background .5s}.pips i.on{background:linear-gradient(90deg,var(--b2),var(--p2))}
+.lv{animation:lvin .6s cubic-bezier(.2,1.4,.4,1)}@keyframes lvin{from{opacity:0;transform:translateX(60px)}}.lv .tag{display:inline-block;padding:.1rem .6rem;border:2px solid var(--ink);border-radius:8px;background:var(--p1);font:700 .65rem Silkscreen;box-shadow:2px 2px 0 var(--ink)}.lv h3{font:800 1.7rem/1.2 'Baloo 2';margin:.4rem 0 .1rem}.lv p{font-size:1.05rem}
+#lvl{position:fixed;left:50%;top:18%;translate:-50% 0;font:700 1.4rem Silkscreen;color:var(--p3);text-shadow:3px 3px 0 var(--ink);opacity:0;pointer-events:none;z-index:6}#lvl.on{animation:lu 1.3s ease-out}@keyframes lu{0%{opacity:0;transform:translateY(20px) scale(.6)}25%{opacity:1;transform:none}80%{opacity:1}100%{opacity:0;transform:translateY(-30px)}}
+#nn{width:100%;height:auto;display:block;border:3px solid var(--ink);border-radius:12px;background:#fff}
+/* question */
+.q{font:800 clamp(1.7rem,8vw,2.4rem)/1.15 'Baloo 2';color:var(--ink)}.q span{display:inline-block;opacity:0}#s3.on .q span{animation:qp .6s cubic-bezier(.2,1.8,.4,1) forwards;animation-delay:calc(.8s + var(--i)*.28s)}@keyframes qp{from{opacity:0;transform:translateY(16px) scale(.6)}to{opacity:1}}
+#rb{width:84px;margin:0 auto;display:block;animation:bob 2.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-7px)}}#rb .e{transform-box:fill-box;transform-origin:center;animation:bl 4s infinite}@keyframes bl{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+#hb{width:100%;margin-top:.8rem;padding:1rem;border:3px solid var(--ink);border-radius:14px;background:var(--p2);box-shadow:5px 5px 0 var(--ink);font:700 .85rem Silkscreen;text-align:center;touch-action:none;opacity:0;transition:opacity .5s,transform .1s}#hb.on{opacity:1}#hb:not(.on){pointer-events:none}#hb.h{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink);background:var(--b2)}
+#st{font:400 .8rem 'Space Mono',monospace;margin-top:.5rem;min-height:1.3rem}
+/* id card */
+#idw{perspective:900px}#id{width:min(86vw,330px);background:linear-gradient(135deg,var(--b1),var(--p1) 55%,var(--b2));border:3px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--ink);padding:1rem;text-align:left;position:relative;overflow:hidden}#s4.on #id{animation:fl 1.4s cubic-bezier(.2,1.2,.3,1)}@keyframes fl{from{transform:rotateY(-100deg) scale(.6);opacity:0}}
+#id:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.7) 50%,transparent 70%);transform:translateX(-120%);animation:sh 3.5s 1.5s infinite}@keyframes sh{to{transform:translateX(120%)}}
+.ih{font:700 .7rem Silkscreen;display:flex;justify-content:space-between}.av{width:74px;height:74px;border:3px solid var(--ink);border-radius:14px;background:linear-gradient(135deg,var(--b2),var(--p2));display:grid;place-items:center;font:800 2.4rem 'Baloo 2';color:var(--cr);text-shadow:2px 2px 0 var(--ink);box-shadow:3px 3px 0 var(--ink)}
+#id h4{font:800 1.7rem/1.1 'Baloo 2'}#id .r{font:400 .78rem/1.6 'Space Mono',monospace}#id .bc{height:26px;margin-top:.6rem;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px,var(--ink) 6px 7px,transparent 7px 11px)}
+#rs p{max-width:22rem;margin:.2rem auto}#rp{max-width:22rem;margin:.5rem auto;padding:.6rem .9rem;border:3px dashed var(--ink);border-radius:12px;font:400 .85rem/1.5 'Space Mono',monospace;background:var(--cr);user-select:text;-webkit-user-select:text}
+#ts{position:fixed;left:50%;bottom:10vh;translate:-50% 0;background:var(--ink);color:var(--cr);padding:.6rem 1rem;border-radius:12px;font:700 .7rem Silkscreen;opacity:0;transition:opacity .5s;z-index:9;pointer-events:none;white-space:nowrap}#ts.on{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.q span{opacity:1!important}}
+</style></head><body>
+<canvas id="bg"></canvas><div id="lvl">LEVEL UP!</div><div id="ts"></div>
+<section id="s0" class="sc on"><div class="win"><div class="tb"><i></i><i></i><i></i><span>anshika_os.exe</span></div><div class="bd"><div id="term"></div><div class="bar"><i id="bt"></i></div></div></div><button class="btn" id="st0">START ▶</button></section>
+<section id="s1" class="sc"><div class="win"><div class="tb"><i></i><i></i><i></i><span>memory_lane.exe</span></div><div class="bd"><div class="pips" id="pips"></div><div id="lvc"></div></div></div><button class="btn b" id="nx1">NEXT LEVEL ▶</button></section>
+<section id="s2" class="sc"><div class="win"><div class="tb"><i></i><i></i><i></i><span>future.ai</span></div><div class="bd"><canvas id="nn" width="640" height="440"></canvas><p style="margin-top:.6rem;font-size:1.05rem" id="ft"></p></div></div><button class="btn b" id="nx2">NEXT ▶</button></section>
+<section id="s3" class="sc"><div class="win"><div class="tb"><i></i><i></i><i></i><span>friendship.exe</span></div><div class="bd" style="text-align:center">
+<svg id="rb" viewBox="0 0 90 90"><path d="M45 8V20" stroke="#26346B" stroke-width="4" stroke-linecap="round"/><path d="M45 10C38 2 32 8 36 12L45 20L54 12C58 8 52 2 45 10Z" fill="#E5559A" stroke="#26346B" stroke-width="2.5" stroke-linejoin="round"/><rect x="14" y="22" width="62" height="50" rx="14" fill="#9CC9FF" stroke="#26346B" stroke-width="4"/><rect x="22" y="30" width="46" height="30" rx="9" fill="#FFFBFE" stroke="#26346B" stroke-width="3"/><ellipse class="e" cx="34" cy="43" rx="4" ry="5.5" fill="#26346B"/><ellipse class="e" cx="56" cy="43" rx="4" ry="5.5" fill="#26346B"/><circle cx="27" cy="52" r="4" fill="#FFA9D0"/><circle cx="63" cy="52" r="4" fill="#FFA9D0"/><path d="M40 52Q45 58 50 52" stroke="#26346B" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<div class="sm" id="qn" style="margin-top:.4rem"></div><div class="q" id="q"></div>
+<div id="hb">HOLD TO INSTALL friendship.exe</div><div class="bar"><i id="ib"></i></div><div id="st"></div></div></div><button class="btn g" id="mb">maybe later</button></section>
+<section id="s4" class="sc"><div id="idw"><div id="id"><div class="ih"><span>BESTIE ID</span><span>#UKG-FOREVER</span></div><div style="display:flex;gap:.8rem;margin-top:.7rem"><div class="av" id="av"></div><div><div class="r">NAME</div><h4 id="idn"></h4><div class="r" style="color:#E5559A">★ BEST FRIEND ★</div></div></div><div class="r" style="margin-top:.6rem">SINCE: UKG<br>SKILLS: Maths ∑ · Code &lt;/&gt; · Design ♡<br>ISSUED BY: <span id="idf"></span><br>STATUS: <b style="color:#4C84E8">VERIFIED ✔</b></div><div class="bc"></div></div></div><div id="rs"></div></section>
+<script>
+// ---- EDIT ME ----
+const CFG={to:'Anshika',from:'Avi',reply:'https://wa.me/91XXXXXXXXXX',q:'Will you be my best friend, bestie?',
+boot:['> booting anshika_os v11.0 ...','> loading maths.dll ........ OK','> loading creativity.exe .... OK','> loading childhood_memories ... FOUND 💙','> status: a little something for you'],
+levels:[['LV 1','UKG','Where it all began. Two tiny kids and a lifetime of memories ahead.'],['LV 2','The growing-up years','So many classes, so many stories. We grew taller, not apart.'],['LV 3','Class 11 · Maths side','Now you solve equations like a boss. So proud of you 🧮'],['LV 4','Next: your big dream','B.Tech, AI, design, anything you pick, you will be amazing 🚀']],
+future:'Maths + Code + Design = YOU. Whatever you choose (AI, Computer Science, Design Engineering), I am your biggest fan 💙💗',
+yes:['Friendship installed ✔','Anshika, you just made Avi’s day. Best friends forever!','Yes Avi, we are best friends! 💙💗'],
+wait:['No problem at all 💙','Take your time, Anshika. Our friendship stays 100% safe, whatever you say.','Hey Avi, I saw it. Thank you, it was really sweet 💙']};
+const $=s=>document.querySelector(s),RM=matchMedia('(prefers-reduced-motion:reduce)').matches,rnd=(a,b)=>a+Math.random()*(b-a),vib=p=>navigator.vibrate&&navigator.vibrate(p),sleep=ms=>new Promise(r=>setTimeout(r,ms)),show=id=>document.querySelectorAll('.sc').forEach(e=>e.classList.toggle('on',e.id==id)),toast=t=>{$('#ts').textContent=t;$('#ts').classList.add('on');setTimeout(()=>$('#ts').classList.remove('on'),3500)};
+$('#qn').textContent='to: '+CFG.to;$('#av').textContent=CFG.to[0];$('#idn').textContent=CFG.to;$('#idf').textContent=CFG.from;$('#ft').textContent=CFG.future;
+$('#q').innerHTML=CFG.q.split(' ').map((w,i)=>`<span style="--i:${i}">${w}</span>`).join(' ');
+let mode='boot',lv=0,hold=0,p=0,nt=0,AC;
+// background: floating maths/code symbols + confetti
+const cv=$('#bg'),x=cv.getContext('2d'),dpr=Math.min(devicePixelRatio,2);let W,H;const rs=()=>{W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};rs();addEventListener('resize',rs);
+const SY=['π','∑','√','∞','∫','x²','</>','{ }','0','1','♡','%','Δ','θ','AI'],FS=[...Array(RM?0:24)].map(()=>({s:SY[rnd(0,SY.length)|0],x:Math.random(),y:Math.random(),v:rnd(.012,.03),z:rnd(14,30),p:rnd(0,6),c:Math.random()<.5?'#4C84E8':'#E5559A'})),CF=[];
+const burst=(ox,oy,n)=>{for(let i=0;i<n;i++){const a=rnd(-Math.PI,0),v=rnd(4,12);CF.push({x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,s:rnd(6,12),c:['#9CC9FF','#FFA9D0','#4C84E8','#E5559A','#FFFBFE'][rnd(0,5)|0],k:rnd(0,3)|0,t:SY[rnd(0,SY.length)|0],rot:rnd(0,6),vr:rnd(-.2,.2)})}};
+function bg(s){x.clearRect(0,0,W,H);x.textAlign='center';x.textBaseline='middle';FS.forEach(f=>{f.y-=f.v/60;if(f.y<-.06)f.y=1.06;x.globalAlpha=.22;x.fillStyle=f.c;x.font=`700 ${f.z}px 'Space Mono',monospace`;x.save();x.translate(f.x*W+Math.sin(s*.5+f.p)*16,f.y*H);x.rotate(Math.sin(s*.4+f.p)*.3);x.fillText(f.s,0,0);x.restore()});x.globalAlpha=1;
+CF.forEach((c,i)=>{c.vy+=.13;c.x+=c.vx;c.y+=c.vy;c.rot+=c.vr;if(c.y>H+30){CF.splice(i,1);return}x.save();x.translate(c.x,c.y);x.rotate(c.rot);x.fillStyle=c.c;if(c.k==0)x.fillRect(-c.s/2,-c.s/2,c.s,c.s);else if(c.k==1){x.font=`700 ${c.s*1.8}px 'Space Mono',monospace`;x.fillText(c.t,0,0)}else{x.beginPath();x.moveTo(0,c.s*.5);x.bezierCurveTo(-c.s,-c.s*.1,-c.s*.4,-c.s,0,-c.s*.35);x.bezierCurveTo(c.s*.4,-c.s,c.s,-c.s*.1,0,c.s*.5);x.fill()}x.restore()})}
+// neural network (maths + code + design = you)
+const nc=$('#nn'),nx=nc.getContext('2d'),LY=[['Maths','Code','Design','Ideas'],[1,2,3,4,5],[1,2,3],['Anshika']],XS=[70,240,400,560];
+const pos=LY.map((l,li)=>l.map((_,i)=>[XS[li],(i+1)*440/(l.length+1)])),ED=[];pos.forEach((l,li)=>{if(li<3)l.forEach((a,i)=>pos[li+1].forEach((b,j)=>ED.push([a,b,(i*7+j*3+li)%10/10])))});
+function nn(s){nx.clearRect(0,0,640,440);nx.lineWidth=2;ED.forEach(([a,b])=>{nx.strokeStyle='rgba(76,132,232,.28)';nx.beginPath();nx.moveTo(...a);nx.lineTo(...b);nx.stroke()});
+ED.forEach(([a,b,o])=>{const ph=(s*.55+o)%1;nx.fillStyle='#E5559A';nx.beginPath();nx.arc(a[0]+(b[0]-a[0])*ph,a[1]+(b[1]-a[1])*ph,4,0,7);nx.fill()});
+pos.forEach((l,li)=>l.forEach(([px,py],i)=>{const out=li==3,r=out?34:18+(li==0?4:0),pu=1+.08*Math.sin(s*3+i+li);nx.fillStyle=out?'#FFA9D0':li?'#D7EBFF':'#9CC9FF';nx.strokeStyle='#26346B';nx.lineWidth=3;nx.beginPath();nx.arc(px,py,r*pu,0,7);nx.fill();nx.stroke();
+if(li==0||out){nx.fillStyle='#26346B';nx.font=`700 ${out?22:19}px 'Baloo 2',sans-serif`;nx.textAlign=li?'center':'left';if(li==0){nx.fillText(LY[0][i],px-60,py+36)}else nx.fillText('♡ '+LY[3][0],px-20,py+58)}}))}
+// hold-to-install
+const ST=['Importing UKG memories…','Installing inside jokes…','Debugging old fights…','Adding bestie permissions…','Installation complete ✔'];
+function tick(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime;o.type='square';o.frequency.value=1100+p*900;g.gain.setValueAtTime(.04,t);g.gain.exponentialRampToValueAtTime(.001,t+.04);o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+.05)}catch(e){}}
+const hb=$('#hb');hb.addEventListener('pointerdown',()=>{if(mode=='q'){hold=1;hb.classList.add('h')}});const rel=()=>{hold=0;hb.classList.remove('h')};addEventListener('pointerup',rel);addEventListener('pointercancel',rel);
+function loop(t){requestAnimationFrame(loop);bg(t/1000);if(mode=='future')nn(t/1000);
+if(mode=='q'){p=Math.max(0,Math.min(1,p+(hold?.0065:-.004)));$('#ib').style.width=p*100+'%';$('#st').textContent=p>0?ST[Math.min(4,p*5|0)]+' '+(p*100|0)+'%':'';if(hold&&t>nt){tick();vib(8);nt=t+85}if(p>=1)done()}}
+requestAnimationFrame(loop);
+function done(){if(mode!='q')return;mode='done';hold=0;vib([60,40,60,40,160]);$('#st').textContent=ST[4]+' 100%';burst(W/2,H*.5,90);setTimeout(()=>burst(W*.25,H*.6,60),350);setTimeout(()=>burst(W*.75,H*.6,60),700);setTimeout(()=>end(1),2000)}
+function end(ok){const c=ok?CFG.yes:CFG.wait;mode='end';show('s4');$('#idw').style.display=ok?'block':'none';
+$('#rs').innerHTML=`<h3 class="hi" style="font-size:1.9rem;margin:.9rem 0 .3rem">${c[0]}</h3><p>${c[1]}</p><div id="rp">${c[2]}</div><a class="btn on" id="ig" target="_blank" rel="noopener" href="${CFG.reply}" style="display:inline-block;text-decoration:none">💌 SEND MY REPLY</a> <button class="btn g on" onclick="location.reload()">REPLAY</button>`;
+$('#ig').onclick=()=>{try{navigator.clipboard.writeText(c[2]);toast('REPLY COPIED, PASTE IT IN THE CHAT 💌')}catch(e){toast('COPY YOUR REPLY ABOVE 💌')}};if(ok){setTimeout(()=>burst(W/2,H*.35,80),700);setTimeout(()=>burst(W/2,H*.3,60),1600)}}
+// flow
+(async()=>{const T=$('#term');for(const l of CFG.boot){const d=document.createElement('div');T.appendChild(d);for(let i=1;i<=l.length;i++){d.textContent=l.slice(0,i);await sleep(RM?1:16)}d.innerHTML=d.textContent.replace(/(OK|FOUND 💙)/,'<b>$1</b>');$('#bt').style.width=(T.children.length/CFG.boot.length*100)+'%';await sleep(RM?1:260)}$('#st0').classList.add('on')})();
+$('#st0').onclick=()=>{vib(20);mode='lv';show('s1');setLv(0)};
+$('#pips').innerHTML=CFG.levels.map(()=>'<i></i>').join('');
+function setLv(i){lv=i;const L=CFG.levels[i];$('#lvc').innerHTML=`<div class="lv"><span class="tag">${L[0]}</span><h3>${L[1]}</h3><p>${L[2]}</p></div>`;document.querySelectorAll('#pips i').forEach((e,k)=>e.classList.toggle('on',k<=i));$('#nx1').classList.remove('on');setTimeout(()=>$('#nx1').classList.add('on'),1400);if(i){$('#lvl').classList.remove('on');void $('#lvl').offsetWidth;$('#lvl').classList.add('on');burst(W/2,H*.4,30);vib(25)}$('#nx1').textContent=i==CFG.levels.length-2?'ONE MORE ▶':i==CFG.levels.length-1?'FUTURE ▶':'NEXT LEVEL ▶'}
+$('#nx1').onclick=()=>{if(lv<CFG.levels.length-1)setLv(lv+1);else{mode='future';show('s2');setTimeout(()=>$('#nx2').classList.add('on'),2600)}};
+$('#nx2').onclick=()=>{mode='qwait';show('s3');setTimeout(()=>{mode='q';hb.classList.add('on')},2600);setTimeout(()=>$('#mb').classList.add('on'),4200)};
+$('#mb').onclick=()=>{if(mode=='q')end(0)};
+</script></body></html>
